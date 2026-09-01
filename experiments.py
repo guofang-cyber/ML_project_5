@@ -75,7 +75,7 @@ ax.grid(axis='y', linestyle='--', alpha=0.7)
 plt.savefig('figures/cancer_boxplot.png', dpi=300, bbox_inches='tight')
 plt.close(fig)
 
-# ----------------- Experiment 3 (Extension): High-Dimensional Digits (64D, k=10) -----------------
+#  Experiment 3 (Extension): High-Dimensional Digits (64D, k=10) 
 print("Running Experiment 3 (Extension): High-Dimensional Multiclass (Digits)...")
 digits_data, _ = load_digits(return_X_y=True)
 X_digits = StandardScaler().fit_transform(digits_data)
@@ -100,4 +100,3 @@ ax.grid(axis='y', linestyle='--', alpha=0.7)
 plt.savefig('figures/digits_boxplot.png', dpi=300, bbox_inches='tight')
 plt.close(fig)
 
-print("\n=== Plots successfully generated and saved to 'figures/' ===")
